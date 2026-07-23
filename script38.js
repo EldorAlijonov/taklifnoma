@@ -38,7 +38,7 @@ const langBtns = document.querySelectorAll('.lang-btn');
 // ========== МУЗЫКАЛЬНЫЙ ПЛЕЕР С ПОДДЕРЖКОЙ СМЕНЫ ЯЗЫКА ==========
 (function() {
     // Создаём аудио элемент
-    const musicFile = 'music/toylar-muborak.mp3';
+    const musicFile = 'music/toylar-muborak.m4a';
     const bgMusic = new Audio(musicFile);
     bgMusic.loop = true;
     bgMusic.volume = 0.5;
