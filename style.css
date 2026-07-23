@@ -1,14 +1,14 @@
 :root {
             --cream:      #ffffff;
-            --warm:       #f9f9f9;
-            --gold:       #363636;
-            --gold-light: #aaaaaa;
-            --gold-dark:  #222222;
-            --blush:      #f8f8f8;
-            --rose:       #f0f0f0;
-            --text:       #1a1a1a;
-            --text-mid:   #444444;
-            --text-soft:  #888888;
+            --warm:       #fffaf0;
+            --gold:       #b88a2d;
+            --gold-light: #e9cf8a;
+            --gold-dark:  #7a5415;
+            --blush:      #fff7e6;
+            --rose:       #f7ecd1;
+            --text:       #3b2a12;
+            --text-mid:   #6f5524;
+            --text-soft:  #a27c34;
             --white:      #ffffff;
         }
 
@@ -2751,5 +2751,202 @@ body.loaded .closing {
     .moments-signature span + span::before {
         display: none;
     }
+}
+
+/* White and gold theme */
+body {
+    background: linear-gradient(180deg, #fffdf7 0%, #fff8e8 48%, #ffffff 100%);
+    color: var(--text);
+}
+
+.hero-overlay {
+    background:
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.94) 0%, rgba(255, 250, 239, 0.82) 42%, rgba(255, 248, 232, 0.8) 70%, rgba(255, 255, 255, 0.96) 100%),
+        radial-gradient(ellipse 70% 45% at 50% 36%, rgba(233, 207, 138, 0.24) 0%, transparent 72%);
+}
+
+.hero-eyebrow,
+.hero-date,
+.tag,
+.closing-tag,
+.date-text,
+.note-text,
+.footer-thanks p {
+    color: var(--gold-dark);
+}
+
+.hero-names em,
+.sec-title,
+.footer-names,
+.closing-text,
+.closing-sig,
+.moment-title,
+.couple-cap p {
+    color: var(--text);
+}
+
+.hero-amp,
+.footer-amp {
+    color: var(--gold);
+}
+
+.hero-date-row::before {
+    background: linear-gradient(to right, transparent, var(--gold-light));
+}
+
+.hero-date-row::after {
+    background: linear-gradient(to left, transparent, var(--gold-light));
+}
+
+.dv-line,
+.or-line,
+.footer-line,
+.ornament-line {
+    background: linear-gradient(90deg, transparent, rgba(184, 138, 45, 0.7), transparent);
+}
+
+.dv-dot,
+.or-dot,
+.note-dot,
+.moments-signature span + span::before {
+    background: var(--gold);
+}
+
+.dv-gem,
+.dv-gem::before,
+.dv-gem::after {
+    background: linear-gradient(135deg, #f8e5a7, #b88a2d 58%, #7a5415);
+}
+
+.divider::before,
+.divider::after,
+.date-icon,
+.copyright-symbol {
+    color: var(--gold);
+}
+
+.quote,
+.calendar-wrapper,
+.gallery-card,
+.location-container,
+.rsvp-container,
+.share-container,
+.guests-container,
+.gift-card-single,
+.detail-card,
+.moment-card {
+    background: rgba(255, 255, 255, 0.86);
+    border-color: rgba(184, 138, 45, 0.18);
+    box-shadow: 0 18px 42px rgba(122, 84, 21, 0.08);
+}
+
+.quote {
+    border-left-color: var(--gold);
+}
+
+.quote::before {
+    background: linear-gradient(135deg, #d9b766 0%, #8a651d 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+
+.quote p,
+.detail-text,
+.gallery-caption h4,
+.address-text strong,
+.form-label,
+.guest-count,
+.share-name,
+.moment-text,
+.moments-signature span,
+.moments-signature p {
+    color: var(--text);
+}
+
+.quote p::after,
+.footer-section::after {
+    background: linear-gradient(90deg, transparent, var(--gold), var(--gold-light), transparent);
+}
+
+.calendar-month,
+.calendar-day:not(.empty),
+.form-input,
+.form-textarea,
+.guest-selector,
+.radio-content {
+    background: #fffdf7;
+    border-color: rgba(184, 138, 45, 0.18);
+}
+
+.calendar-weekday,
+.detail-title,
+.detail-note,
+.gallery-caption p,
+.address-text span,
+.guest-hint,
+.form-note,
+.stat-label {
+    color: var(--text-soft);
+}
+
+.wedding-day,
+.submit-btn,
+.map-btn,
+.detail-card:hover .detail-icon,
+.moment-number,
+.radio-card input:checked + .radio-content,
+.toast-message,
+.copy-btn:hover .share-icon {
+    background: linear-gradient(135deg, #d9b766 0%, #b88a2d 52%, #7a5415 100%);
+    border-color: var(--gold);
+    color: #ffffff;
+}
+
+.wedding-day {
+    box-shadow: 0 0 0 2px rgba(184, 138, 45, 0.2), 0 10px 24px rgba(122, 84, 21, 0.18);
+}
+
+.heart-pulse svg {
+    fill: var(--gold);
+}
+
+@keyframes gentleGlow {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(184, 138, 45, 0.24); background: linear-gradient(135deg, #d9b766 0%, #b88a2d 52%, #7a5415 100%); }
+    50% { box-shadow: 0 0 0 7px rgba(184, 138, 45, 0.1); background: linear-gradient(135deg, #e6c877 0%, #c99b3f 52%, #8a651d 100%); }
+}
+
+.calendar-note {
+    background: rgba(255, 252, 245, 0.78);
+    border-color: rgba(184, 138, 45, 0.24);
+    box-shadow: 0 10px 24px rgba(122, 84, 21, 0.08);
+}
+
+.button-group .map-btn,
+.submit-btn {
+    box-shadow: 0 10px 22px rgba(122, 84, 21, 0.14);
+}
+
+.submit-btn:hover,
+.map-btn:hover,
+.guest-minus:hover,
+.guest-plus:hover {
+    background: linear-gradient(135deg, #c99b3f 0%, #8a651d 100%);
+    color: #ffffff;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(184, 138, 45, 0.12);
+}
+
+.footer-section,
+.closing {
+    background: linear-gradient(180deg, #fffaf0 0%, #ffffff 100%);
+    border-color: rgba(184, 138, 45, 0.14);
+}
+
+.footer-section::before {
+    background: linear-gradient(90deg, transparent, rgba(184, 138, 45, 0.32), transparent);
 }
 
